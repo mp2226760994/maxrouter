@@ -10,10 +10,10 @@
 </p>
 
 <p align="center">
-  <a href="https://maxrouter.io">Website</a> •
+  <a href="https://makesence.dev">Website</a> •
+  <a href="https://ai.silom.cn/console/dashboard?affCode=40ub8d5o">China / 国内</a> •
   <a href="https://s.apifox.cn/8d296eac-09cb-4a76-9ede-36a1722d6389">API Docs</a> •
-  <a href="https://maxrouter.io/console/modelGround">Model List</a> •
-  <a href="https://makesence.dev/blog">Blog</a>
+  <a href="https://makesence.dev/console/modelGround">Model List</a>
 </p>
 
 ---
@@ -32,7 +32,7 @@ Your App → MaxRouter → OpenAI / Anthropic / Google / DeepSeek / xAI / ...
 
 ### 1. Get your API key
 
-Sign up at [maxrouter.io](https://maxrouter.io) and create an API key in the console.
+Sign up at [maxrouter.io](https://makesence.dev) and create an API key in the console.
 
 ### 2. Make your first request
 
@@ -103,7 +103,7 @@ console.log(response.choices[0].message.content);
 | **Alibaba** | qwen-3.5-plus, qwen-3-coder |
 | **Moonshot** | kimi-k2.5, kimi-k2.6 |
 
-Full model list: [maxrouter.io/console/modelGround](https://maxrouter.io/console/modelGround)
+Full model list: [maxrouter.io/console/modelGround](https://makesence.dev/console/modelGround)
 
 ## Pricing Tiers
 
@@ -116,7 +116,7 @@ Full model list: [maxrouter.io/console/modelGround](https://maxrouter.io/console
 | **Support** | Community | Priority | Dedicated |
 | **Price** | Free | $0.10/mo | Contact us |
 
-Model-specific pricing: [maxrouter.io/console/modelGround](https://maxrouter.io/console/modelGround)
+Model-specific pricing: [maxrouter.io/console/modelGround](https://makesence.dev/console/modelGround)
 
 ## Use Cases
 
@@ -149,7 +149,6 @@ else:
 - [Claude Usage Guide](https://s.apifox.cn/8d296eac-09cb-4a76-9ede-36a1722d6389/9020806m0) — Connect Claude Code via MaxRouter
 - [Codex Usage Guide](https://s.apifox.cn/8d296eac-09cb-4a76-9ede-36a1722d6389/9020807m0) — Connect OpenAI Codex via MaxRouter
 - [OpenClaw Usage Guide](https://s.apifox.cn/8d296eac-09cb-4a76-9ede-36a1722d6389/9020808m0) — Connect OpenClaw via MaxRouter
-- [Blog](https://makesence.dev/blog) — Tutorials, comparisons, and best practices
 
 ## Examples
 
@@ -175,7 +174,7 @@ All endpoints follow the OpenAI API format:
 
 ## Contributing
 
-Found a bug? Have a model request? Open an [issue](https://github.com/YOUR_USERNAME/maxrouter/issues).
+Found a bug? Have a model request? Open an [issue](https://github.com/mp2226760994/maxrouter/issues).
 
 ## License
 
@@ -184,5 +183,6 @@ MIT
 ---
 
 <p align="center">
-  Made by <a href="https://maxrouter.io">MaxRouter</a> — One API key for every LLM.
+  Made by <a href="https://makesence.dev">MaxRouter</a> — One API key for every LLM.<br>
+  <a href="https://ai.silom.cn/console/dashboard?affCode=40ub8d5o">China / 国内用户入口</a>
 </p>

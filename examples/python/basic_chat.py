@@ -8,7 +8,7 @@ from openai import OpenAI
 
 # Initialize client with MaxRouter base URL
 client = OpenAI(
-    api_key="YOUR_API_KEY",  # Get your key at https://maxrouter.io/console
+    api_key="YOUR_API_KEY",  # Get your key at https://makesence.dev/console
     base_url="https://maxrouter.io/llm-api/v1",
 )
 

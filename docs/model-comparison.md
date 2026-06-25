@@ -76,4 +76,4 @@ Specialized (reasoning, math)    → o3-mini or deepseek-r1
 
 ## Full Model List
 
-See all 180+ models at [maxrouter.io/console/modelGround](https://maxrouter.io/console/modelGround)
+See all 180+ models at [maxrouter.io/console/modelGround](https://makesence.dev/console/modelGround)

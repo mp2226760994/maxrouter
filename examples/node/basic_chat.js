@@ -7,7 +7,7 @@
 import OpenAI from "openai";
 
 const client = new OpenAI({
-  apiKey: "YOUR_API_KEY", // Get your key at https://maxrouter.io/console
+  apiKey: "YOUR_API_KEY", // Get your key at https://makesence.dev/console
   baseURL: "https://maxrouter.io/llm-api/v1",
 });
 
